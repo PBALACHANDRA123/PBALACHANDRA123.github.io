@@ -17,6 +17,8 @@ Electrical engineer building software with Python, JavaScript and MATLAB. I’m 
 
 ## How I test
 
+[Deployment checks and all 14 workflow runs](https://github.com/PBALACHANDRA123/PBALACHANDRA123.github.io/blob/main/VERIFICATION.md)
+
 The repositories include sample inputs and repeatable checks. Browser demos use local computation, except for requested map routes and asset downloads. The fraud workload and PC telemetry are synthetic. The converter curve is an analytical exercise. Hardware validation and production throughput remain open.
 
 These are AI-assisted portfolio projects. The individual repositories describe assumptions and limits.
