@@ -1,0 +1,72 @@
+[
+  {
+    "project": "fraudscape",
+    "http": 200,
+    "matches": true
+  },
+  {
+    "project": "navigation",
+    "http": 200,
+    "matches": true
+  },
+  {
+    "project": "messages",
+    "http": 200,
+    "matches": true
+  },
+  {
+    "project": "dab",
+    "http": 200,
+    "matches": true
+  },
+  {
+    "project": "pcdoctor",
+    "http": 200,
+    "matches": true
+  },
+  {
+    "project": "localmind",
+    "http": 200,
+    "matches": true
+  },
+  {
+    "project": "gpuflow",
+    "http": 200,
+    "matches": true
+  },
+  {
+    "project": "churnguard",
+    "http": 200,
+    "matches": true
+  },
+  {
+    "project": "docuextract",
+    "http": 200,
+    "matches": true
+  },
+  {
+    "project": "audit",
+    "http": 200,
+    "matches": true
+  },
+  {
+    "project": "relay",
+    "http": 200,
+    "matches": true
+  },
+  {
+    "project": "sales",
+    "http": 200,
+    "matches": true
+  },
+  {
+    "project": "knowledge",
+    "http": 200,
+    "matches": true
+  },
+  {
+    "project": "usage",
+    "http": 200,
+    "matches": true
+  }
+]

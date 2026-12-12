@@ -1,5 +1,7 @@
 # Deployment checks · 13 December 2026 IST
 
+**Server update** · [14 server endpoints and test results](api/README.md) are available alongside the original local demos.
+
 [Release c71fa62](https://github.com/PBALACHANDRA123/PBALACHANDRA123.github.io/commit/c71fa62c6d2f1be7d02cd019dd9859124168b276) serves 14 interactive demos. These are browser demos. The Python HTTP servers, databases and Cloudflare deployment have separate lifecycles.
 
 I checked the published files against the release bytes for 14 MP4s and seven site assets. All matched. Each short clip uses frames from a local Chromium run, with time compressed. The clips do not measure latency.

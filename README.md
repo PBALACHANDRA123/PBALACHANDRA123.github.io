@@ -4,6 +4,8 @@ Electrical engineer building software with Python, JavaScript and MATLAB. I’m 
 
 [Engineering portfolio · English / 日本語](https://pbalachandra123.github.io/) · [LinkedIn](https://www.linkedin.com/in/bala-chandra-a30285379/)
 
+[Run all 14 server APIs](https://balu-relay-langgraph.zestyburr128.chatgpt.site/projects) · [Endpoint list and verification](api/README.md)
+
 ## Selected work
 
 | Project | What to try | Demo |
