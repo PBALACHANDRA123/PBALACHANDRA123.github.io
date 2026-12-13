@@ -1,0 +1,23 @@
+13 December 2026 · release evidence
+===================================
+Scope: local tests, hosted CI and browser previews. No production approval.
+
+Relay
+The live model test used a real download with Chromium at 390 CSS pixels. Output to the capital-of-France prompt included Paris. Reload restored the opted-in conversation, and Clear removed it. Automated streaming tests use a fixture. The graph load test excludes the model, network and storage. No managed chat provider or user accounts were provisioned.
+
+HTTP checks
+For each Python demo, load_check.py verified 100 local requests per phase at concurrency 1, 8, 32 and 1 with SQLite on. Tests ran on a shared Linux environment using the bundled synthetic examples. Connection backlog changed to 64. Request latency varies by hardware and scheduling. This measures a limited burst, not sustained production capacity.
+FraudScape · 32-client p95 (ms) 1030.27 to 175.59 · failures after 0 / 400
+Smart Navigation · 32-client p95 (ms) 1023.89 to 160.01 · failures after 0 / 400
+LocalMind · 32-client p95 (ms) 1047.5 to 117.97 · failures after 0 / 400
+DocuExtract · 32-client p95 (ms) 1025.81 to 172.76 · failures after 0 / 400
+
+Browser and desktop checks
+Navigation used simulated coordinates and a fixture for the second route. The test disabled external map tiles. No road trial was performed.
+LocalMind used the MiniLM download and ranked an annual leave source first for a vacation question. A single query is not a quality benchmark.
+DocuExtract exported a CSV in Chromium and a separate XLSX locally. The sample line total read back as 24100 cents. Updated PDF checks used the same single generated template.
+PC Doctor 0.2 ran locally without hardware sensor data. GitHub Actions ran CLI checks on Windows and Linux and exercised desktop Read and Save JSON on a Linux virtual display. These are not five physical machines.
+
+Security scope
+npm audit --omit=dev covers the Relay Node lockfile. Browser-downloaded runtime assets and model weights are outside that scan. For Python, pip-audit used the 12 explicitly listed versions in python-audit.json with dependency resolution disabled. The optional PyMuPDF pin was changed from 1.26.6 to 1.26.7 after the scan. Neither report covers application logic, infrastructure, unlisted dependencies or future advisories.
+Local API bearer tokens identify a shared caller only. STORE_RESULTS=0 skips future result inserts. Browser history lives on a shared origin. Do not use customer records, private documents or financial data.
