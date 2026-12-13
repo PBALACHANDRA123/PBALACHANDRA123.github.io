@@ -1,0 +1,20 @@
+13 Dec 2026 · Existing public Worker, independent of Python changes. One supplied sample per project via api/verify.py against api/expected.json.
+{'project': 'navigation', 'http': 200, 'matches': True}
+{'project': 'relay', 'http': 200, 'matches': True}
+{'project': 'fraudscape', 'http': 200, 'matches': True}
+{'project': 'pcdoctor', 'http': 200, 'matches': True}
+{'project': 'localmind', 'http': 200, 'matches': True}
+{'project': 'docuextract', 'http': 200, 'matches': True}
+Local Chromium samples. Project 0 Relay, 1 FraudScape, 2 Navigation, 3 LocalMind, 4 DocuExtract. Width in CSS pixels.
+0 390 overflow False
+0 1280 overflow False
+1 390 overflow False
+1 1280 overflow False
+2 390 overflow False
+2 1280 overflow False
+3 390 overflow False
+3 1280 overflow False
+4 390 overflow False
+4 1280 overflow False
+PC Doctor wheel SHA256
+3e7155a083b44c222057ebe2f69081eb13946e415d932cc9ec1d9f765aaf1f9c  wheels/balu_pcdoctor-0.1.0-py3-none-any.whl
