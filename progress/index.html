@@ -43,6 +43,7 @@ topbar();namebox.textContent=names[p];desc.textContent=descriptions[p];
 const [repo,sha]=meta[p],url='https://github.com/PBALACHANDRA123/'+repo+'/tree/'+sha;
 links.innerHTML='<a href="'+url+'">Source ↗</a><a href="'+url+'/evidence">Evidence ↗</a><a href="https://balu-relay-langgraph.zestyburr128.chatgpt.site/projects/'+['relay','fraudscape','navigation','localmind','docuextract','pcdoctor'][p]+'">Existing API demo ↗</a><a href="https://pbalachandra123.github.io/clips/'+repo+'.mp4">Earlier demo ↗</a>'+(p===5?'<a href="https://pbalachandra123.github.io/progress/balu_pcdoctor-0.1.0-py3-none-any.whl">Python wheel</a>':'');
 links.innerHTML+='<a href="https://github.com/PBALACHANDRA123/'+repo+'/actions/runs/'+[49028560450,49061661392,49061666867,49061663672,49061669544,49061650805][p]+'">CI passed ↗</a><a href="https://pbalachandra123.github.io/progress/checks.txt">Smoke tests ↗</a>';
+if(p<5)links.innerHTML+='<a href="https://pbalachandra123.github.io/'+(p===0?'relay/':'demos.html?project='+repo)+'">Browser demo ↗</a>';
 groups.replaceChildren();
 phases.forEach((n,k)=>{const d=document.createElement('details'),s=document.createElement('summary');s.textContent=n;d.append(s);d.open=k===0||filter.value!=='';
  for(let j=bounds[k];j<bounds[k+1];j++){let v=data[p][j];if(filter.value!==''&&+filter.value!==v)continue;

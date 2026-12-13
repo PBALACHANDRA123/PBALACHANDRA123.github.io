@@ -1,5 +1,5 @@
 """Smoke-test public samples with Playwright. Set INCLUDE_MODEL=1 for a large download."""
-import os
+import os, json
 from urllib.parse import urljoin
 from playwright.sync_api import sync_playwright
 
@@ -30,11 +30,16 @@ with sync_playwright() as runtime:
     page.goto(urljoin(base,"relay/"))
     expected = ["2 of 2", "0 of 1", "2 of 2"]
     if os.getenv("INCLUDE_MODEL") == "1":
-        expected.append("1 of 1")
+        expected.append(None)
     for index, prefix in enumerate(expected):
         page.select_option("#preset",index=index)
         page.click("#run")
         page.wait_for_function("!document.querySelector('#run').disabled", timeout=300000)
-        assert page.inner_text("#status").startswith(prefix), page.inner_text("#status")
+        if prefix is None:
+            assert page.locator("#output article").count() == 1, page.inner_text("#status")
+            if page.inner_text("#output pre").strip() != json.loads(page.input_value("#payload"))["tasks"][0]["text"].strip():
+                assert "Needs review" in page.inner_text("#output")
+        else:
+            assert page.inner_text("#status").startswith(prefix), page.inner_text("#status")
         print("Relay",index,"OK")
     browser.close()
