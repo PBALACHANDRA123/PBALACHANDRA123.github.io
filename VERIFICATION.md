@@ -1,3 +1,10 @@
+> **Superseded for seven projects (18 December 2026).** Traffic, message review, DAB, GPU scheduling,
+> audit logs, knowledge retrieval and usage pricing now run as pages in the
+> [demo toolkit](https://bala-demo-toolkit.pbalachandra002.workers.dev), and their engines are covered
+> there by tests, five of them byte-for-byte against the original Python. The rows below are kept as the
+> record of the checks run on 13 December at those revisions; the `demos.html?project=` links in them
+> describe where those demos lived then.
+
 # Deployment checks · 13 December 2026 IST
 
 **Server update** · [14 server endpoints and test results](api/README.md) are available alongside the original local demos.

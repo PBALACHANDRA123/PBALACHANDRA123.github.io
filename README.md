@@ -6,16 +6,29 @@ Electrical engineer building software with Python, JavaScript and MATLAB. I’m 
 
 [Run all 14 server APIs](https://balu-relay-langgraph.zestyburr128.chatgpt.site/projects) · [Endpoint list and verification](api/README.md)
 
-## Selected work
+## Live apps
 
-| Project | What to try | Demo |
+All six run on Cloudflare Workers and redeploy from GitHub on every push. The five private ones use
+Google sign-in restricted to a single address; Relay is public.
+
+| App | What it does | Open |
 |---|---|---|
-| [Relay](https://github.com/PBALACHANDRA123/multi-agent-langgraph-orchest-rator) | Route tasks through LangGraph, inspect rejected evidence and run a local FLAN-T5 summary. | [Run](https://pbalachandra123.github.io/relay/) · [Clip](https://pbalachandra123.github.io/clips/multi-agent-langgraph-orchest-rator.mp4) |
-| [FraudScape](https://github.com/PBALACHANDRA123/FraudScape-Risk-Engine) | Inspect ten-minute risk signals and reproduce a 1,000-payment synthetic benchmark. | [Run](https://pbalachandra123.github.io/demos.html?project=FraudScape-Risk-Engine) · [Clip](https://pbalachandra123.github.io/clips/FraudScape-Risk-Engine.mp4) |
-| [Smart Traffic Navigation](https://github.com/PBALACHANDRA123/Smart-Traffic-Navigation) | Compare weighted paths or explore Chennai roads with OSRM. | [Run](https://pbalachandra123.github.io/chennai/) · [Clip](https://pbalachandra123.github.io/clips/Smart-Traffic-Navigation.mp4) |
-| [GPUFlow](https://github.com/PBALACHANDRA123/GPUFlow-Intelligent-Scheduler) | Compare scheduling policies on a simulated GPU cluster. | [Run](https://pbalachandra123.github.io/demos.html?project=GPUFlow-Intelligent-Scheduler) · [Clip](https://pbalachandra123.github.io/clips/GPUFlow-Intelligent-Scheduler.mp4) |
-| [LocalMind](https://github.com/PBALACHANDRA123/LocalMind-Enterprise-RAG) | Trace a retrieved passage back to its source document. | [Run](https://pbalachandra123.github.io/demos.html?project=LocalMind-Enterprise-RAG) · [Clip](https://pbalachandra123.github.io/clips/LocalMind-Enterprise-RAG.mp4) |
-| [Dual Active Bridge](https://github.com/PBALACHANDRA123/Dual-Active-Bridge-EV-Charger) | Explore the ideal normalized power curve as phase shift changes. | [Run](https://pbalachandra123.github.io/demos.html?project=Dual-Active-Bridge-EV-Charger) · [Clip](https://pbalachandra123.github.io/clips/Dual-Active-Bridge-EV-Charger.mp4) |
+| DocuExtract AI | Invoice fields out of digital text, totals reconciled, documents behind your login | https://docuextract-ai.pbalachandra002.workers.dev |
+| FraudScape Risk Engine | Three explainable rules over a transaction batch, flagged accounts as cases | https://fraudscape-risk-engine.pbalachandra002.workers.dev |
+| LocalMind Enterprise RAG | Ask your own documents, get the exact passages with the matched terms | https://localmind-enterprise-rag.pbalachandra002.workers.dev |
+| Relay · LangGraph workbench | Route a task queue through a state machine and inspect every step | https://relay-langgraph-orchestrator.pbalachandra002.workers.dev |
+| Data Analyst · Text to SQL | A question becomes parameterized SQL, with the value it returns | https://ai-data-analyst-text-to-sql.pbalachandra002.workers.dev |
+| ChurnGuard MLOps | A model trained in CI on real data, with drift against the training baseline | https://churnguard-mlops.pbalachandra002.workers.dev |
+
+## Demo toolkit
+
+Eight smaller engines in one Worker with a shared shell, each page stating what it can and cannot do:
+https://bala-demo-toolkit.pbalachandra002.workers.dev
+
+## Local tool
+
+PC Doctor reads CPU, RAM and disk once, with consent, and prints a plain-language report.
+Download (Python 3.10+ and psutil): https://pcdoctor.pbalachandra002.workers.dev
 
 ## How I test
 
