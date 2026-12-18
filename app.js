@@ -59,16 +59,13 @@ function render() {
   for (const group of groups) {
     const section = document.createElement("section");
     section.className = "group";
-    const eyebrow = document.createElement("p");
-    eyebrow.className = "eyebrow";
-    eyebrow.textContent = group.eyebrow;
     const heading = document.createElement("h3");
     heading.className = "group-title";
     heading.textContent = ja ? group.jp : group.en;
     const intro = document.createElement("p");
     intro.className = "group-intro";
     intro.textContent = ja ? group.intro.jp : group.intro.en;
-    section.append(eyebrow, heading, intro);
+    section.append(heading, intro);
     const grid = document.createElement("div");
     grid.className = "cards";
     for (const item of group.items) {
